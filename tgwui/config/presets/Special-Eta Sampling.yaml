@@ -1,0 +1,4 @@
+do_sample: false
+eta_cutoff: 2
+temperature: 0.7
+repetition_penalty: 1.18
